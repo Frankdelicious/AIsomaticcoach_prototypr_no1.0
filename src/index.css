@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 全局样式 - 平静、专注的设计 */
+@layer base {
+  body {
+    @apply bg-gradient-to-br from-calm-50 via-white to-focus-50;
+    @apply text-gray-800 font-sans antialiased;
+  }
+  
+  * {
+    @apply focus:outline-none focus:ring-2 focus:ring-calm-400 focus:ring-opacity-50;
+  }
+}
+
+/* 自定义组件样式 */
+@layer components {
+  .btn-primary {
+    @apply px-6 py-3 bg-calm-600 text-white rounded-lg font-medium;
+    @apply hover:bg-calm-700 active:bg-calm-800;
+    @apply transition-all duration-200 ease-in-out;
+    @apply shadow-md hover:shadow-lg;
+  }
+  
+  .btn-secondary {
+    @apply px-6 py-3 bg-white text-calm-700 rounded-lg font-medium;
+    @apply border-2 border-calm-300 hover:border-calm-400;
+    @apply transition-all duration-200 ease-in-out;
+  }
+  
+  .card {
+    @apply bg-white/80 backdrop-blur-sm rounded-2xl shadow-lg p-6;
+    @apply border border-gray-100;
+  }
+  
+  .feedback-badge {
+    @apply inline-flex items-center px-4 py-2 rounded-full text-sm font-medium;
+    @apply bg-gradient-to-r from-focus-100 to-calm-100;
+    @apply border border-focus-200;
+    @apply animate-fade-in;
+  }
+}
+
+/* 辅助工具类 */
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .glass-effect {
+    @apply bg-white/70 backdrop-blur-md;
+  }
+}
+
